@@ -72,6 +72,23 @@ See cmake jpg
 It's ok if there is still red as long as you get `Configuring done`
 
 
+• Build lcm in Visual Studio 2017
+o Open ...\lcm-1.4.0\build\lcm.sln (can be done by clicking “Open Project” in CMake) (see cmake-done-2.jpg)
+o Set solution configuration to “Release”
+o Build solution
+• Install lcm
+o Open Visual Studio 2017 as administrator
+o Open ...\lcm-1.4.0\build\lcm.sln
+o Build the “INSTALL” project
+ Right click the INSTALL project → Project Only → Build Only INSTALL
+ This will install the built binaries into C:\Program Files\lcm
+o Add C:\Program Files\lcm\bin to the system PATH environment variable
+
+
+Need to make these edits 
+https://github.com/lcm-proj/lcm/issues/256
+
+TODO: Fork repo
 
 
 
