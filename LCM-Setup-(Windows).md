@@ -30,7 +30,9 @@ x86_64.exe
 4.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
      + Install `msys2-x86_64-20180531.exe` from https://www.msys2.org/ 
      + Run MSYS2 by opening it from the start menu or running C:\msys64\msys2_shell.cmd
+     + ![open msys](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/msys-win-key.jpg)
      + In the MSYS window, run `pacman -S mingw-w64-x86_64-gtk3`
+     + ![pacman](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/pacman.jpg)
      + Add `C:\msys64\mingw64\lib` to PATH environment variable
          + Sets path permanently, but not for current session
              + `setx PATH "C:\msys64\mingw64\lib;%PATH%"`
@@ -51,20 +53,25 @@ x86_64.exe
 5. LCM
     + Clone this repository (can be a temporary location, like the Downloads folder) https://github.com/AmyPhung/lcm
         + Note: This repository was forked because the original one won't build without edits to the source code
-    + Open CMake (cmake-gui) (Can open this by pressing the windows key and searching for "CMake"
-        + Point “Where is the source code” to the ...\lcm-1.4.0
-        + Point “Where to build the binaries” to ...\lcm-1.4.0\build (it should not yet exist, manually write it into the box)
-o Click “Configure” and click “Yes” to create the build directory if it doesn’t exist
-o Specify “Visual Studio 15 2017 Win64” as the generator and use default native compilers
-o Once “Configuring Done” appears...
- Check the “Advanced” box in the upper section of the CMake GUI
- Scroll down in the list of CMake options and uncheck “LCM_ENABLE_TESTS”
- Click “Configure” again
-o Click “Generate”
-
-See cmake jpg
-It's ok if there is still red as long as you get `Configuring done`
-
+    + Configure in CMake
+        + Open CMake (cmake-gui) (Can open this by pressing the windows key and searching for "CMake"
+            + Point “Where is the source code” to the ...\lcm-1.4.0 (e.g. `C:/Users/aphung/Downloads/lcm-1.4.0`)
+            + Point “Where to build the binaries” to ...\lcm-1.4.0\build (e.g. `C:/Users/aphung/Downloads/lcm-1.4.0/build`) (it should not yet exist, manually write it into the box)
+        + Modify the settings ([reference](https://github.com/lcm-proj/lcm/issues/256))
+            + Check the "Advanced" box in the upper section of the CMake GUI
+            + Change these values
+                + `GLIB2_GLIBCONFIG_INCLUDE_DIR` to `C:/msys64/mingw64/lib/glib-2.0/include`
+                + `GLIB2_GLIB_INCLUDE_DIR` to `C:/msys64/mingw64/include/glib-2.0`
+                + `GLIB2_GLIB_LIBRARY` to `C:/msys64/mingw64/lib/libglib-2.0.dll.a`
+                + `GLIB2_GLIB_RUNTIME` to `C:/msys64/mingw64/bin/libglib-2.0-0.dll`
+            + ![modified cmake values](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/glib-edits.jpg)
+        + Click “Configure” and click “Yes” to create the build directory if it doesn’t exist
+            + Specify “Visual Studio 19” as the generator and use default native compilers
+        + Once “Configuring Done” appears
+             + Scroll down in the list of CMake options and uncheck “LCM_ENABLE_TESTS”
+             + Click “Configure” again
+        + Click “Generate”
+             + **Note: There might be some CMake warnings, but as long as it says `Configuring done` in the bottom it should be ok
 
 • Build lcm in Visual Studio 2017
 o Open ...\lcm-1.4.0\build\lcm.sln (can be done by clicking “Open Project” in CMake) (see cmake-done-2.jpg)
