@@ -33,6 +33,7 @@ x86_64.exe
      + Add C:\msys64\mingw64\lib to PATH environment variable
      + Add C:\msys64\mingw64\bin to PATH environment variable
 
+
 + `setx PATH C:\msys64\mingw64\lib`
 
 + Sets path permanently, but not for current session
@@ -47,11 +48,14 @@ x86_64.exe
 
 `echo %PATH%` should be one longer
 
-3. Install CMake
+4. Install CMake
 https://cmake.org/download/
 cmake-3.18.3-win64-x64.msi
 
+
 Add CMake to system path for all users 
+
+5. LCM
 
 o Open CMake (cmake-gui)
 o Point “Where is the source code” to the ...\lcm-1.4.0
@@ -63,6 +67,10 @@ o Once “Configuring Done” appears...
  Scroll down in the list of CMake options and uncheck “LCM_ENABLE_TESTS”
  Click “Configure” again
 o Click “Generate”
+
+See cmake jpg
+It's ok if there is still red as long as you get `Configuring done`
+
 
 
 
@@ -107,3 +115,23 @@ Solution:
 2. Go to Tools -> Get Tools and Features
 3. In the "Workloads" tab enable "Desktop development with C++"
 4. Click Modify at the bottom right
+
+
+``` 
+Could NOT find GLib2_glib (missing: GLIB2_GLIB_LIBRARY) 
+CMake Error at C:/Program Files/CMake/share/cmake-3.18/Modules/FindPackageHandleStandardArgs.cmake:165 (message):
+  Could NOT find GLib2 (missing: GLIB2_GLIB_LIBRARY glib)
+Call Stack (most recent call first):
+  C:/Program Files/CMake/share/cmake-3.18/Modules/FindPackageHandleStandardArgs.cmake:458 (_FPHSA_FAILURE_MESSAGE)
+  cmake/FindGLib2.cmake:114 (find_package_handle_standard_args)
+  CMakeLists.txt:10 (find_package)
+```
+
+Solution: 
+(Note that you can set these in cmake-gui also. You will need to check the 'advanced' check box to see them, however.)
+
+-DGLIB2_GLIBCONFIG_INCLUDE_DIR:PATH=C:/msys64/mingw64/lib/glib-2.0/include \
+-DGLIB2_GLIB_INCLUDE_DIR:PATH=C:/msys64/mingw64/include/glib-2.0 \
+-DGLIB2_GLIB_LIBRARY:FILEPATH=C:/msys64/mingw64/lib/libglib-2.0.dll.a \
+-DGLIB2_GLIB_RUNTIME:FILEPATH=C:/msys64/mingw64/bin/libglib-2.0-0.dll \
+
