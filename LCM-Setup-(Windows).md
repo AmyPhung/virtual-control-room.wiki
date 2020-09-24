@@ -5,6 +5,7 @@ Official instructions:
 
 1.  Install Visual Studio 
      + https://visualstudio.microsoft.com/ (tested with Visual Studio Community 2019)
+     + Check unity hub when downloading
 
 2.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
 GLib (from pdf)
@@ -13,6 +14,18 @@ GLib (from pdf)
 + In the MSYS window, run “pacman -S mingw-w64-x86_64-gtk3”
 + Add C:\msys64\mingw64\lib to PATH environment variable
 + Add C:\msys64\mingw64\bin to PATH environment variable
+
++ `setx PATH C:\msys64\mingw64\lib`
+
++ Sets path permanently, but not for current session
+`C:\>setx PATH "C:\msys64\mingw64\lib;%PATH%"`
++ Sets path for current session, but not permanently
+`C:\>set PATH=C:\msys64\mingw64\lib;%PATH%`
+
++ Sets path permanently, but not for current session
+`C:\>setx PATH "C:\msys64\mingw64\bin;%PATH%"`
++ Sets path for current session, but not permanently
+`C:\>set PATH=C:\msys64\mingw64\bin;%PATH%`
 
 
 
