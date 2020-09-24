@@ -21,12 +21,12 @@ x86_64.exe
         + Upgrade pip package manager by running `python -m pip install --upgrade pip`
         + Install pyjnius package by running `pip install pyjnius`
 
-2. Install Visual Studio 
+3. Install Visual Studio 
      + Download the Windows Visual Studio Community 2019 from [this link](https://visualstudio.microsoft.com/)
      + Check unity hub when downloading
      + Install “Desktop Development with C++”
 
-3.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
+4.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
      + Install `msys2-x86_64-20180531.exe` from https://www.msys2.org/ 
      + Run MSYS2 by opening it from the start menu or running C:\msys64\msys2_shell.cmd
      + In the MSYS window, run `pacman -S mingw-w64-x86_64-gtk3`
