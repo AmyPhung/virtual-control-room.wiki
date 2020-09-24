@@ -1,20 +1,37 @@
-todo
+# Resources:
++ [Official Instructions](https://lcm-proj.github.io/build_instructions.html)
++ [Unofficial PDF of really good instructions](https://drive.google.com/file/d/1PMUiTqGSGyckwXxLLiU5HDJKqALPuE0r/view?usp=sharing)
 
-Official instructions:
-+ https://lcm-proj.github.io/build_instructions.html
+# Setup Instructions
+## Prerequisites
+1. Java **Note: I had java installed and did not test these instructions**
+    + Install jdk-8u191-windows-x64.exe from
+https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+    + Set JAVA_HOME environment variable to C:\Program Files\Java\jdk1.8.0_191
+    + Add C:\Program Files\Java\jdk1.8.0_191\jre\bin to the PATH environment variable
+    + Add C:\Program Files\Java\jdk1.8.0_191\jre\bin\server to the PATH environment variable
+    + Add C:\Program Files\Java\jdk1.8.0_191\bin to the PATH environment variable
 
-1.  Install Visual Studio 
-     + https://visualstudio.microsoft.com/ (tested with Visual Studio Community 2019)
+2. Python **Note: I had python installed and did not test these instructions**
+   + Install Anaconda Python from https://repo.anaconda.com/archive/Anaconda3-5.3.0-Windows-
+x86_64.exe
+   + Add path to Anaconda Python executable to PATH environment variable (default is
+%USERPROFILE%\Anaconda3)
+   + Open Anaconda Prompt
+        + Upgrade pip package manager by running `python -m pip install --upgrade pip`
+        + Install pyjnius package by running `pip install pyjnius`
+
+2. Install Visual Studio 
+     + Download the Windows Visual Studio Community 2019 from [this link](https://visualstudio.microsoft.com/)
      + Check unity hub when downloading
      + Install “Desktop Development with C++”
 
-2.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
-GLib (from pdf)
-+ Install msys2-x86_64-20180531.exe from https://www.msys2.org/ 
-+ Run MSYS2 by running C:\msys64\msys2_shell.cmd
-+ In the MSYS window, run “pacman -S mingw-w64-x86_64-gtk3”
-+ Add C:\msys64\mingw64\lib to PATH environment variable
-+ Add C:\msys64\mingw64\bin to PATH environment variable
+3.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
+     + Install `msys2-x86_64-20180531.exe` from https://www.msys2.org/ 
+     + Run MSYS2 by opening it from the start menu or running C:\msys64\msys2_shell.cmd
+     + In the MSYS window, run `pacman -S mingw-w64-x86_64-gtk3`
+     + Add C:\msys64\mingw64\lib to PATH environment variable
+     + Add C:\msys64\mingw64\bin to PATH environment variable
 
 + `setx PATH C:\msys64\mingw64\lib`
 
@@ -71,3 +88,22 @@ python .\build.py build -p x64 --vs-ver 19 gtk3
 
 GLib (Run-time, dev)
 gettext-runtime (Run-time)
+
+
+
+## Troubleshooting
+see cmake-error.jpg
+```
+CMake Error at CMakeLists.txt:3 (project):
+  Generator
+
+    Visual Studio 16 2019
+
+  could not find any instance of Visual Studio.
+```
+
+Solution: 
+1. Open Visual Studio
+2. Go to Tools -> Get Tools and Features
+3. In the "Workloads" tab enable "Desktop development with C++"
+4. Click Modify at the bottom right
