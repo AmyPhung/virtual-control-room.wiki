@@ -23,8 +23,9 @@ x86_64.exe
 
 3. Install Visual Studio 
      + Download the Windows Visual Studio Community 2019 from [this link](https://visualstudio.microsoft.com/)
-     + Check unity hub when downloading
-     + Install “Desktop Development with C++”
+         + Check unity hub when downloading
+         + Install “Desktop Development with C++”
+![visual studio install options](img/lcm-setup/check-boxes.png)
 
 4.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
      + Install `msys2-x86_64-20180531.exe` from https://www.msys2.org/ 
