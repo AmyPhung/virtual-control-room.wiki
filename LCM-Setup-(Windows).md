@@ -8,11 +8,11 @@ Official instructions:
 
 2.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
 GLib (from pdf)
-o Install msys2-x86_64-20180531.exe from https://www.msys2.org/ 
-o Run MSYS2 by running C:\msys64\msys2_shell.cmd
-o In the MSYS window, run “pacman -S mingw-w64-x86_64-gtk3”
-o Add C:\msys64\mingw64\lib to PATH environment variable
-o Add C:\msys64\mingw64\bin to PATH environment variable
++ Install msys2-x86_64-20180531.exe from https://www.msys2.org/ 
++ Run MSYS2 by running C:\msys64\msys2_shell.cmd
++ In the MSYS window, run “pacman -S mingw-w64-x86_64-gtk3”
++ Add C:\msys64\mingw64\lib to PATH environment variable
++ Add C:\msys64\mingw64\bin to PATH environment variable
 
 
 
