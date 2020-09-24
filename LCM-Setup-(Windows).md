@@ -6,7 +6,22 @@ Official instructions:
 1.  Install Visual Studio 
      + https://visualstudio.microsoft.com/ (tested with Visual Studio Community 2019)
 
-2.  Setup GLib for Windows ([reference](http://www.gtk.org)). (Note: using gvsbuild instructions to work with Visual Studio. Follow the 
+2.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
+GLib (from pdf)
+o Install msys2-x86_64-20180531.exe from https://www.msys2.org/ 
+o Run MSYS2 by running C:\msys64\msys2_shell.cmd
+o In the MSYS window, run “pacman -S mingw-w64-x86_64-gtk3”
+o Add C:\msys64\mingw64\lib to PATH environment variable
+o Add C:\msys64\mingw64\bin to PATH environment variable
+
+
+
+
+
+
+### Unused
+
+(Note: using gvsbuild instructions to work with Visual Studio. Follow the 
 [gvsbuild instructions] here's a few install notes
      + Follow these instructions to set-up (https://github.com/wingtk/gvsbuild)
          + Install MSYS2 (https://www.msys2.org/)
