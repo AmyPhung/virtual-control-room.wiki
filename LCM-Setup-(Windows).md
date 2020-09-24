@@ -11,10 +11,15 @@ Official instructions:
      + Follow these instructions to set-up (https://github.com/wingtk/gvsbuild)
          + Install MSYS2 (https://www.msys2.org/)
                + Note: I had MSYS2 already installed but it wouldn't update properly for me so I reinstalled it
+               + pacman -Syu
          + Install Python 3.6
                + Note: I already had this installed
+         + If you get really weird errors when running the pacman commands, try rebooting your computer, deleting the MSYS folder, and reinstalling.
 
-python .\build.py build -p x64 --vs-ver 15 gtk3
+cd C:\gtk-build\github\gvsbuild
+
+Use install command for 64-bit system and Visual Studio 2019
+python .\build.py build -p x64 --vs-ver 19 gtk3
 
 
 
