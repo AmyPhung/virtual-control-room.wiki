@@ -25,42 +25,35 @@ x86_64.exe
      + Download the Windows Visual Studio Community 2019 from [this link](https://visualstudio.microsoft.com/)
          + Check unity hub when downloading
          + Install “Desktop Development with C++”
-![visual studio install options](img/lcm-setup/check-boxes.jpg?raw=true)
+         + ![visual studio install options](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/check-boxes.jpg)
 
 4.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
      + Install `msys2-x86_64-20180531.exe` from https://www.msys2.org/ 
      + Run MSYS2 by opening it from the start menu or running C:\msys64\msys2_shell.cmd
      + In the MSYS window, run `pacman -S mingw-w64-x86_64-gtk3`
-     + Add C:\msys64\mingw64\lib to PATH environment variable
-     + Add C:\msys64\mingw64\bin to PATH environment variable
-
-
-+ `setx PATH C:\msys64\mingw64\lib`
-
-+ Sets path permanently, but not for current session
-`setx PATH "C:\msys64\mingw64\lib;%PATH%"`
-+ Sets path for current session, but not permanently
-`set PATH=C:\msys64\mingw64\lib;%PATH%`
-
-+ Sets path permanently, but not for current session
-`setx PATH "C:\msys64\mingw64\bin;%PATH%"`
-+ Sets path for current session, but not permanently
-`set PATH=C:\msys64\mingw64\bin;%PATH%`
-
-`echo %PATH%` should be one longer
+     + Add `C:\msys64\mingw64\lib` to PATH environment variable
+         + Sets path permanently, but not for current session
+             + `setx PATH "C:\msys64\mingw64\lib;%PATH%"`
+         + Sets path for current session, but not permanently
+             + `set PATH=C:\msys64\mingw64\lib;%PATH%`
+     + Add `C:\msys64\mingw64\bin` to PATH environment variable
+         + Sets path permanently, but not for current session
+             + `setx PATH "C:\msys64\mingw64\bin;%PATH%"`
+         + Sets path for current session, but not permanently
+             + `set PATH=C:\msys64\mingw64\bin;%PATH%`
+     + After these steps, you should see these values when you run the command `echo %PATH%`
 
 4. Install CMake
-https://cmake.org/download/
-cmake-3.18.3-win64-x64.msi
-
-
-Add CMake to system path for all users 
+    + Download `cmake-3.18.3-win64-x64.msi` from https://cmake.org/download/
+    + Add CMake to system path for all users 
+    + ![cmake add to path](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/cmake-path.jpg)
 
 5. LCM
-
-o Open CMake (cmake-gui)
-o Point “Where is the source code” to the ...\lcm-1.4.0
-o Point “Where to build the binaries” to ...\lcm-1.4.0\build (it should not yet exist)
+    + Clone this repository (can be a temporary location, like the Downloads folder) https://github.com/AmyPhung/lcm
+        + Note: This repository was forked because the original one won't build without edits to the source code
+    + Open CMake (cmake-gui) (Can open this by pressing the windows key and searching for "CMake"
+        + Point “Where is the source code” to the ...\lcm-1.4.0
+        + Point “Where to build the binaries” to ...\lcm-1.4.0\build (it should not yet exist, manually write it into the box)
 o Click “Configure” and click “Yes” to create the build directory if it doesn’t exist
 o Specify “Visual Studio 15 2017 Win64” as the generator and use default native compilers
 o Once “Configuring Done” appears...
