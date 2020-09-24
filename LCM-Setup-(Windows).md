@@ -6,6 +6,7 @@ Official instructions:
 1.  Install Visual Studio 
      + https://visualstudio.microsoft.com/ (tested with Visual Studio Community 2019)
      + Check unity hub when downloading
+     + Install “Desktop Development with C++”
 
 2.  Setup GLib for Windows ([reference](http://www.gtk.org)). 
 GLib (from pdf)
@@ -33,7 +34,21 @@ GLib (from pdf)
 https://cmake.org/download/
 cmake-3.18.3-win64-x64.msi
 
-Add CMake to system path
+Add CMake to system path for all users 
+
+o Open CMake (cmake-gui)
+o Point “Where is the source code” to the ...\lcm-1.4.0
+o Point “Where to build the binaries” to ...\lcm-1.4.0\build (it should not yet exist)
+o Click “Configure” and click “Yes” to create the build directory if it doesn’t exist
+o Specify “Visual Studio 15 2017 Win64” as the generator and use default native compilers
+o Once “Configuring Done” appears...
+ Check the “Advanced” box in the upper section of the CMake GUI
+ Scroll down in the list of CMake options and uncheck “LCM_ENABLE_TESTS”
+ Click “Configure” again
+o Click “Generate”
+
+
+
 
 ### Unused
 
