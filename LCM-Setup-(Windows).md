@@ -18,16 +18,16 @@ GLib (from pdf)
 + `setx PATH C:\msys64\mingw64\lib`
 
 + Sets path permanently, but not for current session
-`C:\>setx PATH "C:\msys64\mingw64\lib;%PATH%"`
+`setx PATH "C:\msys64\mingw64\lib;%PATH%"`
 + Sets path for current session, but not permanently
-`C:\>set PATH=C:\msys64\mingw64\lib;%PATH%`
+`set PATH=C:\msys64\mingw64\lib;%PATH%`
 
 + Sets path permanently, but not for current session
-`C:\>setx PATH "C:\msys64\mingw64\bin;%PATH%"`
+`setx PATH "C:\msys64\mingw64\bin;%PATH%"`
 + Sets path for current session, but not permanently
-`C:\>set PATH=C:\msys64\mingw64\bin;%PATH%`
+`set PATH=C:\msys64\mingw64\bin;%PATH%`
 
-
+`echo %PATH%` should be one longer
 
 
 
