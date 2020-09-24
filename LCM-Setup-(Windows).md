@@ -29,8 +29,11 @@ GLib (from pdf)
 
 `echo %PATH%` should be one longer
 
+3. Install CMake
+https://cmake.org/download/
+cmake-3.18.3-win64-x64.msi
 
-
+Add CMake to system path
 
 ### Unused
 
