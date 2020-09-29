@@ -4,13 +4,16 @@
 
 # Setup Instructions
 ## Prerequisites
-1. Java **Note: I had java installed and did not test these instructions**
+1. Java **Note: Tested and Updated By Ever**
     + Install jdk-8u261-windows-x64.exe from
 https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-    + Set JAVA_HOME environment variable to C:\Program Files\Java\jdk1.8.0_261
-    + Add C:\Program Files\Java\jdk1.8.0_261\jre\bin to the PATH environment variable
-    + Add C:\Program Files\Java\jdk1.8.0_261\jre\bin\server to the PATH environment variable
-    + Add C:\Program Files\Java\jdk1.8.0_261\bin to the PATH environment variable
+    + Open up a Command Prompt
+         + Set `JAVA_HOME` environment variable to `C:\Program Files\Java\jdk1.8.0_261`
+             + `set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_261` (for current session)
+             + `setx JAVA_HOME "C:\Program Files\Java\jdk1.8.0_261"`(for every subsequent session)
+         + Add `C:\Program Files\Java\jdk1.8.0_261\jre\bin`, `C:\Program Files\Java\jdk1.8.0_261\jre\bin\server`, `C:\Program Files\Java\jdk1.8.0_261\bin` to the `PATH` environment variable
+             + `set PATH=C:\Program Files\Java\jdk1.8.0_261\bin;C:\Program Files\Java\jdk1.8.0_261\jre\bin\server;C:\Program Files\Java\jdk1.8.0_261\jre\bin;%PATH%` (for current session)
+             + `setx PATH "C:\Program Files\Java\jdk1.8.0_261\bin;C:\Program Files\Java\jdk1.8.0_261\jre\bin\server;C:\Program Files\Java\jdk1.8.0_261\jre\bin;%PATH%"` (for every subsequent session
 
 2. Python **Note: I had python installed and did not test these instructions**
    + Install Anaconda Python from https://repo.anaconda.com/archive/Anaconda3-5.3.0-Windows-
