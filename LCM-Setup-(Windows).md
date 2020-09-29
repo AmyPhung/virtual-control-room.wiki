@@ -5,12 +5,12 @@
 # Setup Instructions
 ## Prerequisites
 1. Java **Note: I had java installed and did not test these instructions**
-    + Install jdk-8u191-windows-x64.exe from
+    + Install jdk-8u261-windows-x64.exe from
 https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-    + Set JAVA_HOME environment variable to C:\Program Files\Java\jdk1.8.0_191
-    + Add C:\Program Files\Java\jdk1.8.0_191\jre\bin to the PATH environment variable
-    + Add C:\Program Files\Java\jdk1.8.0_191\jre\bin\server to the PATH environment variable
-    + Add C:\Program Files\Java\jdk1.8.0_191\bin to the PATH environment variable
+    + Set JAVA_HOME environment variable to C:\Program Files\Java\jdk1.8.0_261
+    + Add C:\Program Files\Java\jdk1.8.0_261\jre\bin to the PATH environment variable
+    + Add C:\Program Files\Java\jdk1.8.0_261\jre\bin\server to the PATH environment variable
+    + Add C:\Program Files\Java\jdk1.8.0_261\bin to the PATH environment variable
 
 2. Python **Note: I had python installed and did not test these instructions**
    + Install Anaconda Python from https://repo.anaconda.com/archive/Anaconda3-5.3.0-Windows-
