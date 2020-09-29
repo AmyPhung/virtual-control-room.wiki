@@ -33,6 +33,7 @@ x86_64.exe
      + ![open msys](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/msys-win-key.jpg)
      + In the MSYS window, run `pacman -S mingw-w64-x86_64-gtk3`
      + ![pacman](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/pacman.jpg)
+     + Open a Command Prompt
      + Add `C:\msys64\mingw64\lib` to PATH environment variable
          + Sets path permanently, but not for current session
              + `setx PATH "C:\msys64\mingw64\lib;%PATH%"`
