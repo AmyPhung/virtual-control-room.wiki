@@ -71,21 +71,21 @@ x86_64.exe
                 + `GLIB2_GLIB_RUNTIME` to `C:/msys64/mingw64/bin/libglib-2.0-0.dll`
             + ![modified cmake values](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/glib-edits.jpg)
         + Click “Configure” and click “Yes” to create the build directory if it doesn’t exist
-            + Specify “Visual Studio 19” as the generator and use default native compilers
+            + Specify “Visual Studio 16 2019” as the generator and use default native compilers
         + Once “Configuring Done” appears
              + Scroll down in the list of CMake options and uncheck “LCM_ENABLE_TESTS”
              + Click “Configure” again
         + Click “Generate”
              + **Note: There might be some CMake warnings, but as long as it says `Configuring done` in the bottom it should be ok**
-    + Build lcm in Visual Studio 2017
-        + Open ...\lcm-1.4.0\build\lcm.sln (can be done by clicking “Open Project” in CMake)
+    + Build lcm in Visual Studio 2019
+        + Open ...\lcm-1.4.0\build\lcm.sln (can be done by clicking “Open Project” in CMake. Find it manually if "Open Project" opens the file in a different version of Visual Studio)
         + ![open project button](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/cmake-done-2.jpg)
         + Set solution configuration to “Release”
         + ![release button](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/release-option.jpg)
         + Build solution
         + ![build solution button](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/all-build-option.jpg)
     + Install lcm
-       + Close and reopen Visual Studio 2017 as administrator
+       + Close and reopen Visual Studio 2019 as administrator
        + ![run as admin](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/visual-studio-admin.jpg)
        + Open `...\lcm-1.4.0\build\lcm.sln`
        + Build the “INSTALL” project
