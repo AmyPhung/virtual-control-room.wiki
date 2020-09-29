@@ -54,6 +54,7 @@ x86_64.exe
 5. LCM
     + Clone this repository (can be a temporary location, like the Downloads folder) https://github.com/AmyPhung/lcm
         + Note: This repository was forked because the original one won't build without edits to the source code
+    + Delete the build folder within the cloned lcm repo
     + Configure in CMake
         + Open CMake (cmake-gui) (Can open this by pressing the windows key and searching for "CMake"
             + Point “Where is the source code” to the ...\lcm-1.4.0 (e.g. `C:/Users/aphung/Downloads/lcm-1.4.0`)
