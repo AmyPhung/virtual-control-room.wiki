@@ -15,7 +15,7 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
              + `set PATH=C:\Program Files\Java\jdk1.8.0_261\bin;C:\Program Files\Java\jdk1.8.0_261\jre\bin\server;C:\Program Files\Java\jdk1.8.0_261\jre\bin;%PATH%` (for current session)
              + `setx PATH "C:\Program Files\Java\jdk1.8.0_261\bin;C:\Program Files\Java\jdk1.8.0_261\jre\bin\server;C:\Program Files\Java\jdk1.8.0_261\jre\bin;%PATH%"` (for every subsequent session
 
-2. Python **Note: I had python installed and did not test these instructions**
+2. Python **Note: Tested and updated by Amy (new setup)**
    + Install Anaconda Python from https://www.anaconda.com/products/individual
    + Add path to Anaconda Python executable to PATH environment variable (default is
 %USERPROFILE%\Anaconda3)
