@@ -58,7 +58,7 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
 5. LCM
     + Clone this repository (can be a temporary location, like the Downloads folder) https://github.com/AmyPhung/lcm 
         + Note: This repository was forked because the original one won't build without edits to the source code
-    + If git isn't installed, download it from here https://gitforwindows.org/
+        + If git isn't installed, download it from here https://gitforwindows.org/
     + Configure in CMake
         + Open CMake (cmake-gui) (Can open this by pressing the windows key and searching for "CMake"
             + Point “Where is the source code” to the ...\lcm-1.4.0 (e.g. `C:/Users/aphung/Downloads/lcm-1.4.0`)
