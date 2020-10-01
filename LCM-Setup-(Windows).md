@@ -16,10 +16,11 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
              + `setx PATH "C:\Program Files\Java\jdk1.8.0_261\bin;C:\Program Files\Java\jdk1.8.0_261\jre\bin\server;C:\Program Files\Java\jdk1.8.0_261\jre\bin;%PATH%"` (for every subsequent session
 
 2. Python **Note: I had python installed and did not test these instructions**
-   + Install Anaconda Python from https://repo.anaconda.com/archive/Anaconda3-5.3.0-Windows-
-x86_64.exe
+   + Install Anaconda Python from https://www.anaconda.com/products/individual
    + Add path to Anaconda Python executable to PATH environment variable (default is
 %USERPROFILE%\Anaconda3)
+       + `set JAVA_HOME=C:\%USERPROFILE%\Anaconda3`
+       + `setx JAVA_HOME=C:\%USERPROFILE%\Anaconda3` 
    + Open Anaconda Prompt
         + Upgrade pip package manager by running `python -m pip install --upgrade pip`
         + Install pyjnius package by running `pip install pyjnius`
