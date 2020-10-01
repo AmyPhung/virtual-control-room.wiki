@@ -19,8 +19,8 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
    + Install Anaconda Python from https://www.anaconda.com/products/individual
    + Add path to Anaconda Python executable to PATH environment variable (default is
 %USERPROFILE%\Anaconda3)
-       + `set JAVA_HOME=C:\%USERPROFILE%\Anaconda3`
-       + `setx JAVA_HOME=C:\%USERPROFILE%\Anaconda3` 
+       + `set PATH=C:\%USERPROFILE%\Anaconda3`
+       + `setx PATH=C:\%USERPROFILE%\Anaconda3` 
    + Open Anaconda Prompt
         + Upgrade pip package manager by running `python -m pip install --upgrade pip`
         + Install pyjnius package by running `pip install pyjnius`
