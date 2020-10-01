@@ -63,7 +63,7 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
         + Open CMake (cmake-gui) (Can open this by pressing the windows key and searching for "CMake"
             + Point “Where is the source code” to the ...\lcm-1.4.0 (e.g. `C:/Users/aphung/Downloads/lcm-1.4.0`)
             + Point “Where to build the binaries” to ...\lcm-1.4.0\build (e.g. `C:/Users/aphung/Downloads/lcm-1.4.0/build`) (it should not yet exist, manually write it into the box)
-            + Click Configure and use the default options
+            + Click "Configure" and use the default options (Specify “Visual Studio 16 2019” as the generator and use default native compilers). There will be errors, this is normal - we will fix them in a bit!
         + Modify the settings ([reference](https://github.com/lcm-proj/lcm/issues/256))
             + Check the "Advanced" box in the upper section of the CMake GUI
             + Change these values
@@ -72,11 +72,10 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
                 + `GLIB2_GLIB_LIBRARY` to `C:/msys64/mingw64/lib/libglib-2.0.dll.a`
                 + `GLIB2_GLIB_RUNTIME` to `C:/msys64/mingw64/bin/libglib-2.0-0.dll`
             + ![modified cmake values](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/glib-edits.jpg)
-        + Click “Configure” and click “Yes” to create the build directory if it doesn’t exist
-            + Specify “Visual Studio 16 2019” as the generator and use default native compilers
+        + Click “Configure” again
         + Once “Configuring Done” appears
              + Scroll down in the list of CMake options and uncheck “LCM_ENABLE_TESTS”
-             + Click “Configure” again
+             + Click “Configure” again - There should be no more red boxes at this point
         + Click “Generate”
              + **Note: There might be some CMake warnings, but as long as it says `Configuring done` in the bottom it should be ok**
     + Build lcm in Visual Studio 2019
