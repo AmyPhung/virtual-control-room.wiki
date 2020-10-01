@@ -63,6 +63,7 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
         + Open CMake (cmake-gui) (Can open this by pressing the windows key and searching for "CMake"
             + Point “Where is the source code” to the ...\lcm-1.4.0 (e.g. `C:/Users/aphung/Downloads/lcm-1.4.0`)
             + Point “Where to build the binaries” to ...\lcm-1.4.0\build (e.g. `C:/Users/aphung/Downloads/lcm-1.4.0/build`) (it should not yet exist, manually write it into the box)
+            + Click Configure and use the default options
         + Modify the settings ([reference](https://github.com/lcm-proj/lcm/issues/256))
             + Check the "Advanced" box in the upper section of the CMake GUI
             + Change these values
