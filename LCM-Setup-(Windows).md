@@ -73,6 +73,7 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
                 + `GLIB2_GLIB_LIBRARY` to `C:/msys64/mingw64/lib/libglib-2.0.dll.a`
                 + `GLIB2_GLIB_RUNTIME` to `C:/msys64/mingw64/bin/libglib-2.0-0.dll`
                 + Uncheck `LCM_ENABLE_PYTHON`
+                + Uncheck `LCM_ENABLE_TESTS`
             + ![modified cmake values](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/glib-edits.jpg)
         + Click “Configure” again
         + Once “Configuring Done” appears
