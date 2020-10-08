@@ -64,6 +64,7 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
             + Point “Where is the source code” to the ...\lcm-1.4.0 (e.g. `C:/Users/aphung/Downloads/lcm-1.4.0`)
             + Point “Where to build the binaries” to ...\lcm-1.4.0\build (e.g. `C:/Users/aphung/Downloads/lcm-1.4.0/build`) (it should not yet exist, manually write it into the box)
             + Click "Configure" and use the default options (Specify “Visual Studio 16 2019” as the generator and use default native compilers). There will be errors, this is normal - we will fix them in a bit!
+            + EXCEPT if you get an error saying that `No CMAKE_C_COMPILER could be found`, or `No CMAKE_CXX_COMPILER could be found`. This error looks like the following. ![cmake compiler not found error](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/cmake-compiler-not-found.jpg) To fix this, you'll want to go back to your Visual Studio Installer, uncheck and recheck "Desktop Development with c++" and reinstall Visual Studio. Then try clicking "Configure" again.
         + Modify the settings ([reference](https://github.com/lcm-proj/lcm/issues/256))
             + Check the "Advanced" box in the upper section of the CMake GUI
             + Change these values
