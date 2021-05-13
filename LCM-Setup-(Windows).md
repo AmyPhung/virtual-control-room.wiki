@@ -103,6 +103,12 @@ https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.
          + `set PATH=C:\Program Files (x86)\lcm\bin;%PATH%`
 
 ## Troubleshooting
+### `Error: libglib2.0-0.dll was not found` or `path truncated to 1024 characters`
+![glib error](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/glib-error.PNG)
+
+#### Solution: 
+Ensure that all paths are properly added - if this error pops up, instead of adding the paths through the command line, open the environment variable editor on the computer and add the paths manually
+
 ### Error: Could not find any instance of Visual Studio
 ![cmake error](https://github.com/AmyPhung/virtual-control-room/blob/master/img/lcm-setup/cmake-error.jpg)
 ```
